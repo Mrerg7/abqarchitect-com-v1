@@ -10,7 +10,7 @@ const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-
 ---
 
 <Layout title={title} description={description} ogImage={ogImage}>
-  <SEO title={title} description={description} ogImage={ogImage} pathname="/" />
+  <SEO title={title} description={description} ogImage={ogImage} pathname="/" slot="head" />
   <StructuredData
     schema={{
       '@context': 'https://schema.org',
@@ -19,7 +19,7 @@ const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-
           '@type': 'WebSite',
           name: 'abqarchitect.com',
           description: description,
-          url: 'https://abqarchitect.com',
+          url: 'https://abqarchitect.com/',
         },
         {
           '@type': 'Product',
@@ -28,7 +28,7 @@ const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-
           offers: {
             '@type': 'Offer',
             availability: 'https://schema.org/InStock',
-            url: 'https://abqarchitect.com',
+            url: 'https://abqarchitect.com/',
             businessFunction: 'https://schema.org/Sell',
           },
         },

@@ -7,6 +7,9 @@ const title = 'abqarchitect.com — Premium Exact-Match Domain for Albuquerque A
 const description =
   'Acquire abqarchitect.com — the definitive exact-match premium domain for Albuquerque architecture. Infinite brand equity, unmatched local SEO power, and timeless digital real estate. Offered at $14,997.';
 const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-45d8-c9c8-0295ca077c00/public';
+const siteUrl = 'https://abqarchitect.com/';
+const price = '14997';
+const priceCurrency = 'USD';
 ---
 
 <Layout title={title} description={description} ogImage={ogImage}>
@@ -19,17 +22,67 @@ const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-
           '@type': 'WebSite',
           name: 'abqarchitect.com',
           description: description,
-          url: 'https://abqarchitect.com/',
+          url: siteUrl,
         },
         {
           '@type': 'Product',
+          '@id': `${siteUrl}#product`,
           name: 'abqarchitect.com Domain',
-          description: 'Premium exact-match domain name for Albuquerque architecture. The definitive digital identity for an architect, architecture firm, or developer in ABQ.',
+          description:
+            'Premium exact-match domain name for Albuquerque architecture. The definitive digital identity for an architect, architecture firm, or developer in ABQ.',
+          image: [ogImage],
+          sku: 'abqarchitect-com',
+          mpn: 'abqarchitect-com',
+          brand: {
+            '@type': 'Brand',
+            name: 'abqarchitect.com',
+          },
           offers: {
             '@type': 'Offer',
+            url: siteUrl,
+            price,
+            priceCurrency,
+            priceValidUntil: '2027-12-31',
             availability: 'https://schema.org/InStock',
-            url: 'https://abqarchitect.com/',
             businessFunction: 'https://schema.org/Sell',
+            itemCondition: 'https://schema.org/NewCondition',
+            seller: {
+              '@type': 'Organization',
+              name: 'Desert Rich',
+              email: 'sales@desertrich.com',
+            },
+            shippingDetails: {
+              '@type': 'OfferShippingDetails',
+              shippingRate: {
+                '@type': 'MonetaryAmount',
+                value: '0',
+                currency: 'USD',
+              },
+              shippingDestination: {
+                '@type': 'DefinedRegion',
+                addressCountry: 'US',
+              },
+              deliveryTime: {
+                '@type': 'ShippingDeliveryTime',
+                handlingTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: 1,
+                  maxValue: 5,
+                  unitCode: 'DAY',
+                },
+                transitTime: {
+                  '@type': 'QuantitativeValue',
+                  minValue: 0,
+                  maxValue: 0,
+                  unitCode: 'DAY',
+                },
+              },
+            },
+            hasMerchantReturnPolicy: {
+              '@type': 'MerchantReturnPolicy',
+              applicableCountry: 'US',
+              returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+            },
           },
         },
       ],
@@ -57,7 +110,7 @@ const ogImage = 'https://imagedelivery.net/-sPAUAWeA405NiWJ0SNIQA/7df816c6-7e7f-
           <span class="text-xs font-semibold tracking-[2px] text-white/90">PREMIUM EXACT-MATCH &bull; RARE GEO-PROFESSION ASSET</span>
         </div>
 
-        <h1 class="text-[80px] md:text-[100px] leading-[0.86] font-semibold tracking-[-6.5px] text-white mb-2 heading-serif">
+        <h1 class="text-[48px] sm:text-[64px] md:text-[100px] leading-[0.86] font-semibold tracking-[-3px] sm:tracking-[-4px] md:tracking-[-6.5px] text-white mb-2 heading-serif">
           abqarchitect<span class="text-amber-500">.</span>com
         </h1>
 

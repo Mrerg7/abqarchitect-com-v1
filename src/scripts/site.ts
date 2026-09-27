@@ -1,7 +1,7 @@
 const EMAIL = "sales@desertrich.com";
 
 const ASKING =
-  "I want to acquire abqarchitect.com at the asking price of $14,997 USD. Please send escrow instructions and the transfer options (registrar push or auth code).";
+  "I want to acquire abqarchitect.com at the asking price of $100,000 USD. Please send escrow instructions and the transfer options (registrar push or auth code).";
 
 const OFFER =
   "I would like to make an offer on abqarchitect.com.\n\nOffer (USD):\nIntended use:\n";

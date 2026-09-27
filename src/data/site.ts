@@ -2,9 +2,9 @@ export const site = {
   domain: "abqarchitect.com",
   name: "abqarchitect.com",
   url: "https://abqarchitect.com/",
-  price: "14997",
-  priceDisplay: "$14,997",
-  floorDisplay: "$9,500",
+  price: "100000",
+  priceDisplay: "$100,000",
+  floorDisplay: "$100,000",
   currency: "USD",
   email: "sales@desertrich.com",
   seller: "Desert Rich",
@@ -18,7 +18,7 @@ export const homeTitle =
   "abqarchitect.com for Sale | Albuquerque Architect Domain";
 
 export const homeDescription =
-  "abqarchitect.com is for sale at $14,997. Exact-match .com for an Albuquerque architect, firm, or developer. Escrow included. Full ownership transfer.";
+  "abqarchitect.com is for sale at $100,000. Exact-match .com for an Albuquerque architect, firm, or developer. Escrow included. Full ownership transfer.";
 
 export const mailtoHref = `mailto:${site.email}?subject=${encodeURIComponent(
   "Acquisition Inquiry - abqarchitect.com",
@@ -32,7 +32,7 @@ export const faqs: Faq[] = [
   {
     id: "for-sale",
     q: "Is abqarchitect.com for sale?",
-    a: "Yes. It is a one-time domain purchase with a full ownership transfer. The asking price is $14,997 USD. Serious offers at or above $9,500 are reviewed. You are buying the domain name only — not an architecture practice, a client list, or a ready-made business.",
+    a: "Yes. It is a one-time domain purchase with a full ownership transfer. The asking price is $100,000 USD. Offers under $100,000 are not reviewed. You are buying the domain name only — not an architecture practice, a client list, or a ready-made business.",
   },
   {
     id: "seller",
@@ -47,7 +47,7 @@ export const faqs: Faq[] = [
   {
     id: "process",
     q: "How does the purchase work?",
-    a: "Send your name, email, and either acceptance of $14,997 or an offer at or above $9,500. If both sides agree, escrow is opened. You fund escrow, the domain is pushed or the auth code is released, and escrow pays the seller once you control the name. Most transfers finish within one to five business days.",
+    a: "Send your name, email, and acceptance of the $100,000 asking price. If both sides agree, escrow is opened. You fund escrow, the domain is pushed or the auth code is released, and escrow pays the seller once you control the name. Most transfers finish within one to five business days.",
   },
   {
     id: "worth",
@@ -62,7 +62,7 @@ export const faqs: Faq[] = [
   {
     id: "offer",
     q: "Is the price negotiable?",
-    a: "The asking price is $14,997. Offers under $9,500 are not considered. A short note on who you are and how you will use the name is more useful than a low opening number.",
+    a: "The price is $100,000. Offers under $100,000 are not considered. A short note on who you are and how you will use the name is the right way to start.",
   },
 ];
 

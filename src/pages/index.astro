@@ -53,7 +53,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <p class="mt-4 text-sm text-zinc-300">
         Asking price <span class="font-semibold text-white">{site.priceDisplay}</span>
         <span class="mx-2 text-zinc-500">·</span>
-        Offers from {site.floorDisplay}
+        Firm. Nothing under that is reviewed.
       </p>
     </div>
   </header>
@@ -190,7 +190,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
           <p class="text-sm font-semibold text-amber-500">01</p>
           <h3 class="mt-3 flex items-center gap-2 text-xl font-semibold text-white"><Icon name="mail" class="h-5 w-5 text-amber-500" /> Inquire</h3>
           <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-            Send your name, email, and either the asking price or an offer at or above {site.floorDisplay}. Replies go to {site.email}.
+            Send your name, email, and acceptance of the {site.priceDisplay} price. Replies go to {site.email}.
           </p>
         </li>
         <li class="rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
@@ -238,8 +238,8 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
             <dd class="font-medium text-white">Yes</dd>
           </div>
           <div class="flex items-center justify-between gap-4">
-            <dt class="text-zinc-400">Offers considered from</dt>
-            <dd class="font-medium text-white">{site.floorDisplay}</dd>
+            <dt class="text-zinc-400">Offers under asking price</dt>
+            <dd class="font-medium text-white">Not reviewed</dd>
           </div>
         </dl>
         <a href={mailtoHref} class="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-amber-500 px-5 text-base font-semibold text-zinc-950 hover:bg-amber-400">

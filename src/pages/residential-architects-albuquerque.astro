@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/residential-architects-albuquerque/"
+  crumb="Residential Architecture"
+  eyebrow="Custom Homes & Remodels"
+  title="Residential Architecture in Albuquerque: Sandia Heights, North Valley, Foothills, Nob Hill & Los Ranchos"
+  metaTitle="Residential Architecture in Albuquerque | Custom Homes & Neighborhood Context"
+  description="Neighborhood-by-neighborhood reference for residential architecture in Albuquerque: Sandia Heights, North Valley, Foothills, Nob Hill, and Los Ranchos."
+  intro="Residential projects in the Albuquerque metro span ground-up desert-modern custom homes on sloped granite lots, adobe and courtyard renovations in the Rio Grande Valley, and thoughtful urban infill additions."
+  image={site.home}
+  imageAlt="Modern house in the Albuquerque desert at sunset, Sandia Mountains beyond"
+  imageCaption="Custom high-desert residences in Albuquerque align indoor-outdoor living with Sandia and mesa views."
+  sections={[
+    {
+      heading: "1. Key Residential Micro-Markets",
+      body: [
+        "Each part of the Albuquerque metro brings distinct topography, architectural expectations, and site-engineering requirements:"
+      ],
+      cards: [
+        { title: "Sandia Heights & Foothills", text: "Sloped foothill parcels with granite boulders, tramway and city-light views, HOA architectural review committees, and stepped contemporary plans." },
+        { title: "North Valley & Los Ranchos", text: "Mature cottonwood canopies, acequia-adjacent lots, single-story Pueblo and Territorial compounds, guest casitas, and shaded outdoor portals." },
+        { title: "Nob Hill & University Area", text: "Walkable mid-century neighborhoods favoring sensitively scaled additions, studio casitas, and modern interior reconfigurations." },
+        { title: "Westside & Mesa Views", text: "Open horizon lots facing east toward the Sandia Mountains, where east-west solar control and wind-sheltered courtyards shine." }
+      ]
+    },
+    {
+      heading: "2. Planning a Custom Home or Major Remodel",
+      body: [
+        "Successful residential builds align survey data, soils testing, and IDO zoning checks before schematic design starts."
+      ],
+      bullets: [
+        { label: "Topographic & geotechnical surveys", text: "Essential on sloped Foothills lots and collapsible desert soils." },
+        { label: "Indoor-outdoor transitions", text: "Deep covered portals, pocket sliding glass, and sheltered courtyards extend usable living space across three seasons." },
+        { label: "Energy & mechanical coordination", text: "Right-sized heat pumps, radiant floors, and high-R envelopes handle both summer heat and crisp winter nights." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/albuquerque-architecture-styles/", title: "Architecture Styles", desc: "Pueblo Revival, Territorial, Mid-Century, and desert modern." },
+    { href: "/high-desert-climate-design/", title: "High-Desert Climate Design", desc: "Passive solar orientation and thermal mass at 5,312 ft." },
+    { href: "/architect-selection-guide-albuquerque/", title: "Architect Selection Guide", desc: "NMBEA licensure verification and AIA project phases." }
+  ]}
+/>

@@ -5,7 +5,7 @@ import StructuredData from "../components/StructuredData.astro";
 import Icon from "../components/Icon.astro";
 import InquiryForm from "../components/InquiryForm.astro";
 import FaqList from "../components/FaqList.astro";
-import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from "../data/site";
+import { faqs, graphSchema, guides, homeDescription, homeTitle, mailtoHref, site } from "../data/site";
 ---
 
 <Layout title={homeTitle}>
@@ -39,15 +39,15 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
         The exact-match domain for an Albuquerque architect.
       </p>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-zinc-200">
-        Thirteen letters, a .com, and the local phrase clients already search. Serious offers considered for a one-time, domain-only ownership transfer through escrow.
+        Thirteen letters, a .com, and the local phrase clients already search. An Albuquerque studio can run its portfolio, client portal, and AI assistant from this single address. Only the domain registration is for sale — serious offers considered.
       </p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row">
-        <a href="#acquire" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-white px-6 text-base font-semibold text-zinc-950 hover:bg-amber-50">
+        <a href="/acquire/" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-white px-6 text-base font-semibold text-zinc-950 hover:bg-amber-50">
           Inquire about this domain
           <Icon name="arrow" class="h-4 w-4" />
         </a>
-        <a href="/albuquerque-architecture/" class="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/30 px-6 text-base font-medium text-white hover:bg-white/10">
-          Albuquerque Architecture Guide
+        <a href="#guides" class="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/30 px-6 text-base font-medium text-white hover:bg-white/10">
+          Explore ABQ Architecture Guides
         </a>
       </div>
       <p class="mt-4 text-sm text-zinc-300">
@@ -83,7 +83,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
     <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Who it’s for</p>
     <h2 class="mt-3 max-w-2xl text-4xl text-white heading-serif sm:text-5xl">Three buyers. One category name.</h2>
     <p class="mt-4 max-w-2xl text-base leading-relaxed text-zinc-300 sm:text-lg">
-      abqarchitect.com is not a coined brand you have to explain. It says the market and the profession before the homepage loads.
+      abqarchitect.com is not a coined brand you have to explain. It states the market and the profession before the homepage loads, and can anchor a firm’s public portfolio, client portal, and AI intake assistant under one roof.
     </p>
     <div class="mt-8 grid gap-4 md:grid-cols-3">
       <article class="lift rounded-3xl border border-zinc-800 bg-zinc-900 p-6">
@@ -107,42 +107,25 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
     </div>
   </section>
 
-  <section id="value" class="border-y border-zinc-800 bg-zinc-900 py-16 sm:py-20">
+  <section id="guides" class="border-y border-zinc-800 bg-zinc-900 py-16 sm:py-20">
     <div class="mx-auto max-w-screen-xl px-4 sm:px-6">
-      <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Why this domain</p>
-      <h2 class="mt-3 max-w-2xl text-4xl text-white heading-serif sm:text-5xl">The name is the advantage.</h2>
+      <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Albuquerque Architecture Resource</p>
+      <h2 class="mt-3 max-w-2xl text-4xl text-white heading-serif sm:text-5xl">Local design, climate, and permitting guides.</h2>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-zinc-400">
-        Exact-match does not mean a ranking promise. It means you are not spending the next decade teaching the market a made-up word.
+        Independent reference guides covering Albuquerque architectural vernaculars, 5,312-ft high-desert passive solar engineering, City of Albuquerque IDO zoning, and New Mexico architect licensure.
       </p>
-      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <article class="lift flex flex-col rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
-          <Icon name="search" class="h-7 w-7 text-amber-500" />
-          <h3 class="mt-5 text-xl font-semibold text-white">Search language</h3>
-          <p class="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
-            Lines up with “ABQ architect,” “Albuquerque architect,” and “architect ABQ” — the phrases people actually type.
-          </p>
-        </article>
-        <article class="lift flex flex-col rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
-          <Icon name="mark" class="h-7 w-7 text-amber-500" />
-          <h3 class="mt-5 text-xl font-semibold text-white">No explanation</h3>
-          <p class="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
-            Short enough to say on a call, specific enough that a client knows the city and the work.
-          </p>
-        </article>
-        <article class="lift flex flex-col rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
-          <Icon name="layers" class="h-7 w-7 text-amber-500" />
-          <h3 class="mt-5 text-xl font-semibold text-white">Your use</h3>
-          <p class="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
-            Firm site, portfolio, design directory, or a name you hold. After transfer, the DNS is yours.
-          </p>
-        </article>
-        <article class="lift flex flex-col rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
-          <Icon name="gem" class="h-7 w-7 text-amber-500" />
-          <h3 class="mt-5 text-xl font-semibold text-white">Hard to replace</h3>
-          <p class="mt-3 flex-1 text-sm leading-relaxed text-zinc-400">
-            Local abbreviation, profession, and .com in one string. When this sale closes, that string is gone.
-          </p>
-        </article>
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {guides.map((g) => (
+          <a href={g.href} class="lift flex flex-col justify-between rounded-3xl border border-zinc-800 bg-zinc-950 p-6 hover:border-amber-500/50">
+            <div>
+              <h3 class="text-lg font-semibold text-white">{g.title}</h3>
+              <p class="mt-2.5 text-sm leading-relaxed text-zinc-400">{g.desc}</p>
+            </div>
+            <span class="mt-5 inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-amber-400">
+              Read guide <Icon name="arrow" class="h-3.5 w-3.5" />
+            </span>
+          </a>
+        ))}
       </div>
     </div>
   </section>
@@ -153,10 +136,10 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">A city people abbreviate.</h2>
       <div class="mt-5 space-y-4 text-base leading-relaxed text-zinc-300">
         <p>
-          Albuquerque is New Mexico’s largest city. The work here runs from high-desert custom residences and adaptive reuse to healthcare, university campuses, and commercial buildings shaped by elevation, climate, and light.
+          Albuquerque is New Mexico’s largest city. Architectural work here spans high-desert custom homes, Pueblo and Territorial Revival renovations, Route 66 adaptive reuse, healthcare, and campus buildings shaped by elevation, climate, and light.
         </p>
         <p>
-          Locals say ABQ — the airport code, the shorthand, the way the city shows up in a search box. A firm that owns abqarchitect.com is speaking that dialect on day one.
+          Locals say ABQ — the airport code, the shorthand, the way the city shows up in a search box. A firm that owns abqarchitect.com speaks that dialect on day one.
         </p>
       </div>
       <ul class="mt-6 space-y-3 text-sm text-zinc-300">
@@ -179,57 +162,6 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
         High-desert residential architecture in Albuquerque framed against the Sandia Mountains.
       </figcaption>
     </figure>
-  </section>
-
-  <section id="albuquerque-architecture" class="border-t border-zinc-800 bg-zinc-900/60 py-16 sm:py-20">
-    <div class="mx-auto grid max-w-screen-xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
-      <figure class="overflow-hidden rounded-3xl border border-zinc-800 lg:order-1">
-        <img
-          src={site.detail}
-          alt="Architectural material and light detail inspired by Albuquerque high-desert design"
-          width="1200"
-          height="750"
-          class="aspect-[16/10] w-full object-cover"
-          loading="lazy"
-          decoding="async"
-        />
-        <figcaption class="border-t border-zinc-800 bg-zinc-900 px-5 py-4 text-sm text-zinc-300">
-          Thermal mass, deep shade, and clean geometry define contemporary New Mexico architecture.
-        </figcaption>
-      </figure>
-      <div class="lg:order-2">
-        <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Local architectural context</p>
-        <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">Designing for the Rio Grande Valley.</h2>
-        <div class="mt-5 space-y-4 text-base leading-relaxed text-zinc-300">
-          <p>
-            Architecture in Albuquerque responds to roughly 5,300 feet of elevation, intense high-desert sun, arid soils, and dramatic diurnal temperature swings between midday heat and cool desert nights.
-          </p>
-          <p>
-            From Pueblo Revival and Territorial Revival neighborhoods in Old Town and the North Valley to contemporary desert-modern residences in Sandia Heights and infill projects along Central Avenue, local architects navigate the City of Albuquerque Integrated Development Ordinance (IDO), Historic Preservation Overlays, and New Mexico Board of Examiners for Architects (NMBEA) licensure standards.
-          </p>
-        </div>
-        <div class="mt-6 grid gap-3 sm:grid-cols-2">
-          <div class="rounded-2xl border border-zinc-800 bg-zinc-950 p-4">
-            <h3 class="text-sm font-semibold text-white">Climate &amp; Passive Solar</h3>
-            <p class="mt-1.5 text-xs leading-relaxed text-zinc-400">
-              South-facing glazing, deep portals and overhangs, thermal-mass walls, and xeriscaped stormwater capture.
-            </p>
-          </div>
-          <div class="rounded-2xl border border-zinc-800 bg-zinc-950 p-4">
-            <h3 class="text-sm font-semibold text-white">Zoning &amp; Permitting</h3>
-            <p class="mt-1.5 text-xs leading-relaxed text-zinc-400">
-              City of Albuquerque IDO zone districts, Historic Overlay reviews, and NMBEA-stamped construction documents.
-            </p>
-          </div>
-        </div>
-        <div class="mt-6">
-          <a href="/albuquerque-architecture/" class="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 underline-offset-2 hover:underline">
-            Read the full Albuquerque Architecture &amp; Permitting Guide
-            <Icon name="arrow" class="h-4 w-4" />
-          </a>
-        </div>
-      </div>
-    </div>
   </section>
 
   <section id="process" class="border-t border-zinc-800 bg-zinc-900 py-16 sm:py-20">
@@ -267,7 +199,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Acquire</p>
       <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">Domain-only sale. Full ownership.</h2>
       <p class="mt-4 text-base leading-relaxed text-zinc-300">
-        This is a category domain for an Albuquerque practice, developer, or long-term holder. The transaction is the domain registration and clean transfer through escrow.
+        Only the domain registration is for sale. The transaction is the name, clean transfer, and escrow chosen by buyer and seller.
       </p>
     </div>
     <div class="mt-8 grid items-start gap-6 lg:grid-cols-2">
@@ -314,14 +246,5 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
         <FaqList items={faqs} />
       </div>
     </div>
-  </section>
-
-  <section class="mx-auto max-w-screen-xl px-4 py-16 text-center sm:px-6">
-    <blockquote class="mx-auto max-w-2xl">
-      <p class="text-2xl leading-snug text-white heading-serif sm:text-3xl">
-        “The best domains don’t just point at a website. They name the category.”
-      </p>
-      <footer class="mt-4 text-sm text-zinc-500">For the architect, developer, or holder who wants the Albuquerque name.</footer>
-    </blockquote>
   </section>
 </Layout>

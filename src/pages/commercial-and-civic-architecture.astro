@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/commercial-and-civic-architecture/"
+  crumb="Commercial & Civic"
+  eyebrow="Adaptive Reuse & Urban Infill"
+  title="Commercial & Civic Architecture in Albuquerque: Route 66 Adaptive Reuse, Downtown & Nob Hill Infill"
+  metaTitle="Commercial & Civic Architecture in Albuquerque | Adaptive Reuse & Infill"
+  description="Overview of commercial, institutional, and adaptive-reuse architecture in Albuquerque along Central Avenue (Route 66), Downtown, Nob Hill, and medical/campus corridors."
+  intro="Albuquerque’s commercial and civic architecture spans adaptive reuse of historic Route 66 buildings, mixed-use urban infill, healthcare facilities, higher-education campuses, and regional industrial and studio spaces."
+  image={site.hero}
+  imageAlt="Modern architecture in Albuquerque with the Sandia Mountains behind it"
+  imageCaption="Commercial and civic design in Albuquerque pairs durable high-desert materials with urban corridor activation."
+  sections={[
+    {
+      heading: "1. Active Commercial & Civic Project Types",
+      body: [
+        "Commercial architecture in central New Mexico balances code compliance, pedestrian shade, and long-term envelope durability:"
+      ],
+      cards: [
+        { title: "Central Ave / Route 66 Adaptive Reuse", text: "Repositioning mid-century motels, retail storefronts, and warehouses into hospitality, creative offices, and neighborhood dining." },
+        { title: "Downtown & Nob Hill Mixed-Use Infill", text: "Ground-floor retail with upper-story residential or studio space aligned with Albuquerque’s IDO mixed-use corridors." },
+        { title: "Healthcare & Life Sciences", text: "Clinics, outpatient centers, and research spaces requiring specialized mechanical, acoustic, and accessibility engineering." },
+        { title: "Civic, Cultural & Campus Buildings", text: "Libraries, community centers, and university facilities showcasing shaded plazas and regionally grounded materials." }
+      ]
+    },
+    {
+      heading: "2. Commercial Code & Delivery Considerations",
+      body: [
+        "Commercial and civic builds in Albuquerque involve stamped architectural, structural, MEP, and civil drawings reviewed under New Mexico Building Code, ADA accessibility standards, and commercial IECC energy requirements."
+      ],
+      bullets: [
+        { label: "Change-of-occupancy analysis", text: "Critical when converting legacy Route 66 retail or warehouse structures to hospitality or assembly uses." },
+        { label: "Shaded pedestrian interfaces", text: "Canopies, arcades, and desert-adapted streetscapes improve comfort along sun-exposed corridors." },
+        { label: "Integrated delivery", text: "Early coordination between architect, structural/MEP engineers, and general contractor controls cost and schedule." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/permitting-and-zoning-abq/", title: "Permitting & IDO Zoning", desc: "Mixed-use IDO districts and City Planning reviews." },
+    { href: "/architect-selection-guide-albuquerque/", title: "Architect Selection Guide", desc: "NMBEA licensure and AIA delivery phases." },
+    { href: "/brand-and-seo-value/", title: "Brand & SEO Value", desc: "Positioning an ABQ architecture firm on abqarchitect.com." }
+  ]}
+/>

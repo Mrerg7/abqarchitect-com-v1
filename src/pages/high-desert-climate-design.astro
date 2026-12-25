@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/high-desert-climate-design/"
+  crumb="High-Desert Climate Design"
+  eyebrow="Climate-Responsive Engineering"
+  title="High-Desert Climate Design in Albuquerque: 5,312-Ft Elevation, Solar Orientation & Thermal Mass"
+  metaTitle="High-Desert Climate Design in Albuquerque | Passive Solar & Thermal Mass"
+  description="How Albuquerque architects design for 5,312-ft elevation, 30-degree diurnal swings, passive solar orientation, thermal mass walls, and summer monsoon drainage."
+  intro="Sitting at roughly 5,312 feet in New Mexico’s Rio Grande Valley, Albuquerque combines intense high-altitude solar radiation, low humidity, cold winter nights, and brief but intense summer monsoon storms."
+  image={site.detail}
+  imageAlt="Architectural material and light detail inspired by Albuquerque high-desert design"
+  imageCaption="Deep overhangs, thermal mass, and calibrated glazing moderate Albuquerque’s high-altitude sun."
+  sections={[
+    {
+      heading: "1. Solar Orientation & Shading Geometry",
+      body: [
+        "With more than 300 sunny days annually, window placement does more for comfort and utility bills than almost any mechanical upgrade."
+      ],
+      bullets: [
+        { label: "South-facing winter gain", text: "Primary living spaces oriented south capture low-angle winter sun while calibrated roof overhangs block high summer sun." },
+        { label: "West-facing heat control", text: "West elevations facing mesa sunsets require deep portals, vertical fins, or low-SHGC glazing to avoid late-afternoon overheating." },
+        { label: "Daylighting without glare", text: "Clerestory windows and shaded courtyards bounce soft indirect light deep into interior rooms." }
+      ]
+    },
+    {
+      heading: "2. Thermal Mass, Diurnal Swings & Monsoon Drainage",
+      body: [
+        "Albuquerque regularly sees 25 to 35 degree day-to-night temperature swings. Pairing high thermal mass with continuous exterior insulation smooths indoor temperatures across seasons."
+      ],
+      cards: [
+        { title: "Thermal Mass Assemblies", text: "Adobe, rammed earth, insulated concrete forms (ICF), and concrete floors store daytime solar warmth and release it overnight." },
+        { title: "Monsoon Roof & Site Drainage", text: "Flat roofs rely on tapered insulation, properly sized canales or scuppers, and positive site grading into rock swales or cisterns." },
+        { title: "High-Altitude Envelope Durability", text: "UV-resistant stucco systems, thermally broken metal frames, and durable roof membranes resist intense ultraviolet exposure." },
+        { title: "Water-Wise Xeriscaping", text: "Native desert plantings, shade trees on west exposures, and rainwater harvesting reduce outdoor water demand." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/albuquerque-architecture-styles/", title: "Architecture Styles", desc: "Pueblo Revival, Territorial, Mid-Century, and desert-modern forms." },
+    { href: "/residential-architects-albuquerque/", title: "Residential Architecture", desc: "Site planning across Foothills, North Valley, and Nob Hill." },
+    { href: "/permitting-and-zoning-abq/", title: "Permitting & IDO Zoning", desc: "City of Albuquerque energy codes, setbacks, and reviews." }
+  ]}
+/>

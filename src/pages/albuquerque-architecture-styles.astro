@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/albuquerque-architecture-styles/"
+  crumb="Architecture Styles"
+  eyebrow="Regional Vernaculars"
+  title="Albuquerque Architecture Styles: Pueblo Revival, Territorial, Mid-Century & High-Desert Modern"
+  metaTitle="Albuquerque Architecture Styles | Pueblo Revival, Territorial & Desert Modern"
+  description="Guide to Albuquerque architectural styles: Pueblo Revival, Territorial Revival, Mid-Century Modern along Route 66, and contemporary high-desert architecture."
+  intro="Albuquerque’s neighborhoods showcase four distinct architectural traditions shaped by New Mexico’s Indigenous building heritage, territorial brick-and-timber craftsmanship, Route 66 modernism, and contemporary high-desert engineering."
+  image={site.home}
+  imageAlt="Modern house in the Albuquerque desert at sunset, Sandia Mountains beyond"
+  imageCaption="Contemporary high-desert residential massing set against Albuquerque’s Sandia Mountains."
+  sections={[
+    {
+      heading: "1. Four Core Albuquerque Vernaculars",
+      body: [
+        "Local architects and homeowners frequently balance historic neighborhood character with modern energy performance across these four styles:"
+      ],
+      cards: [
+        { title: "Pueblo Revival", text: "Stepped earth-tone stucco parapets, rounded wall edges, projecting vigas, latillas, deep-set window reveals, and shaded portals prominent in Old Town, the North Valley, and UNM." },
+        { title: "Territorial Revival", text: "Flat-roofed adobe or stucco forms topped with brick coping, crisp white pedimented window trim, and squared wooden portal posts common in Los Ranchos and historic central districts." },
+        { title: "Mid-Century & Route 66 Modern", text: "Low-slung roofs, decorative breeze-block screens, clerestory windows, and neon-era commercial storefronts concentrated along Nob Hill and Central Avenue." },
+        { title: "Contemporary High-Desert Modern", text: "Board-formed concrete, weathered steel, warm cedar soffits, and expansive view-oriented glazing engineered for sloped Foothills and Sandia Heights lots." }
+      ]
+    },
+    {
+      heading: "2. Matching Style to Albuquerque Neighborhoods",
+      body: [
+        "Lot geometry, tree canopy, and municipal overlays vary sharply between the Rio Grande Bosque and the Sandia Foothills. Before sketching elevations, project teams evaluate streetscape scale, view corridors, and any Historic Preservation Overlay Zone guidelines."
+      ],
+      bullets: [
+        { label: "Old Town & Huning Highland", text: "Historic context prioritizes compatible massing, setbacks, and facade rhythms." },
+        { label: "North Valley & Los Ranchos", text: "Larger irrigated parcels support single-story courtyard compounds, adobe walls, and shaded portals." },
+        { label: "Sandia Heights & Foothills", text: "Sloped granite sites favor terraced desert-modern plans capturing western sunset views over the mesa." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/high-desert-climate-design/", title: "High-Desert Climate Design", desc: "Solar orientation, thermal mass, and monsoon drainage at 5,312 ft." },
+    { href: "/permitting-and-zoning-abq/", title: "Permitting & IDO Zoning", desc: "City of Albuquerque IDO districts and Historic Overlay reviews." },
+    { href: "/residential-architects-albuquerque/", title: "Residential Architecture", desc: "Custom homes and remodels across ABQ neighborhoods." }
+  ]}
+/>

@@ -1,0 +1,33 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+---
+<GuidePage
+  pathname="/terms/"
+  crumb="Terms"
+  eyebrow="Legal"
+  title="Terms of Use & Domain Disclaimer"
+  metaTitle="Terms of Use | abqarchitect.com"
+  description="Terms of use and concept/for-sale legal disclaimer for abqarchitect.com."
+  intro="abqarchitect.com is an informational concept website and domain-for-sale listing. By viewing this site, you acknowledge the terms below."
+  showAcquire={false}
+  isArticle={false}
+  sections={[
+    {
+      heading: "Not an Operating Architecture Firm",
+      body: [
+        "abqarchitect.com is not an operating architecture firm and does not offer architectural, engineering, zoning, permitting, or legal services. All regional architecture guides on this site are general informational references only and should be verified directly with a New Mexico-licensed architect and applicable municipal authorities."
+      ]
+    },
+    {
+      heading: "Domain-Only Sale & Escrow",
+      body: [
+        "Only the abqarchitect.com domain name registration is offered for sale; serious offers considered. No search engine rankings, traffic levels, or business outcomes are guaranteed. Any agreed acquisition transfers through an escrow provider chosen by buyer and seller."
+      ]
+    }
+  ]}
+  related={[
+    { href: "/privacy/", title: "Privacy Policy", desc: "How site communications are handled." },
+    { href: "/acquire/", title: "Acquire Domain", desc: "How domain transfer works." },
+    { href: "/", title: "Overview", desc: "Return to abqarchitect.com." }
+  ]}
+/>

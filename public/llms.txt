@@ -1,14 +1,23 @@
 # abqarchitect.com
 
-> Exact-match .com domain for an Albuquerque architect, architecture studio, or developer, paired with an Albuquerque high-desert architecture and permitting reference guide.
+> Exact-match .com domain for an Albuquerque architect, architecture studio, or developer, paired with local reference guides on Albuquerque architectural styles, high-desert climate design, and City of Albuquerque IDO permitting.
 
 ## Domain Status
 - Status: Available for acquisition (domain-only sale; serious offers considered)
 - Contact: sales@desertrich.com
-- Transfer: Full ownership transfer via an escrow provider chosen by buyer and seller
-- Notice: This website is an informational concept and domain-for-sale page, not an operating architecture firm.
+- Transfer: Full ownership transfer through an escrow provider chosen by buyer and seller
+- Notice: This website is an informational concept resource and domain-for-sale listing, not an operating architecture firm.
 
-## Pages
-- [Overview & Domain Acquisition](https://abqarchitect.com/): Exact-match domain overview, high-desert context, and direct acquisition details.
-- [Albuquerque Architecture Guide](https://abqarchitect.com/albuquerque-architecture/): Reference on Pueblo Revival, Territorial Revival, and desert-modern styles, passive solar climate design, City of Albuquerque IDO zoning, Historic Preservation Overlays, and NMBEA licensure.
-- [FAQ](https://abqarchitect.com/faq/): Common questions on domain transfer, escrow, and Albuquerque architectural context.
+## Pages (12 Routes)
+- [Overview](https://abqarchitect.com/): Exact-match domain overview, hub positioning, and local guide index.
+- [Albuquerque Architecture Styles](https://abqarchitect.com/albuquerque-architecture-styles/): Pueblo Revival, Territorial Revival, Mid-Century Modern, and contemporary high-desert styles.
+- [High-Desert Climate Design](https://abqarchitect.com/high-desert-climate-design/): 5,312-ft elevation, diurnal swings, passive solar orientation, thermal mass, and monsoon drainage.
+- [Permitting & Zoning in ABQ](https://abqarchitect.com/permitting-and-zoning-abq/): City of Albuquerque Integrated Development Ordinance (IDO), City Planning review, and Historic Preservation Overlay Zones.
+- [Residential Architecture in Albuquerque](https://abqarchitect.com/residential-architects-albuquerque/): Custom homes and remodels across Sandia Heights, North Valley, Foothills, Nob Hill, and Los Ranchos.
+- [Commercial & Civic Architecture](https://abqarchitect.com/commercial-and-civic-architecture/): Central Avenue / Route 66 adaptive reuse, Downtown & Nob Hill infill, healthcare, and civic projects.
+- [Architect Selection Guide](https://abqarchitect.com/architect-selection-guide-albuquerque/): Verifying NMBEA licensure and AIA design phases (SD, DD, CD, CA).
+- [Brand & SEO Value](https://abqarchitect.com/brand-and-seo-value/): Exact-match ABQ search capture and studio domain-hub positioning.
+- [Acquire abqarchitect.com](https://abqarchitect.com/acquire/): Direct offer and escrow transfer instructions.
+- [FAQ](https://abqarchitect.com/faq/): Frequently asked questions on acquisition and Albuquerque architecture context.
+- [Privacy Policy](https://abqarchitect.com/privacy/): Static site privacy notice.
+- [Terms of Use](https://abqarchitect.com/terms/): Concept and domain-only legal disclaimer.

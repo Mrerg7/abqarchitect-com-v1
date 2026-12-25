@@ -1,0 +1,31 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/acquire/"
+  crumb="Acquire"
+  eyebrow="Domain Acquisition"
+  title="Acquire abqarchitect.com"
+  metaTitle="Acquire abqarchitect.com | Serious Offers Considered"
+  description="How to acquire abqarchitect.com: domain-only sale, serious offers considered via sales@desertrich.com, transfer through an escrow provider chosen by buyer and seller."
+  intro="abqarchitect.com is available for one-time domain acquisition with full ownership transfer. Serious offers considered."
+  sections={[
+    {
+      heading: "Acquisition Process",
+      body: [
+        "Only the abqarchitect.com domain registration is offered for sale. No operating architecture firm, client list, software, or ongoing obligations are included."
+      ],
+      bullets: [
+        { label: "1. Submit your offer", text: "Email sales@desertrich.com with your offer amount, organization, and target timeline." },
+        { label: "2. Escrow agreement", text: "Once both parties agree on terms, transfer proceeds through an escrow provider chosen by buyer and seller." },
+        { label: "3. Clean transfer", text: "Domain transfers via registrar push or authorization code, typically completing within one to five business days." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/brand-and-seo-value/", title: "Brand & SEO Value", desc: "Why exact-match ABQ naming stands out." },
+    { href: "/faq/", title: "Buying FAQ", desc: "Answers on transfer mechanics and ownership." },
+    { href: "/", title: "Homepage", desc: "Return to the abqarchitect.com overview." }
+  ]}
+/>

@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/architect-selection-guide-albuquerque/"
+  crumb="Architect Selection Guide"
+  eyebrow="Due Diligence & Project Phases"
+  title="Albuquerque Architect Selection Guide: Verifying NMBEA Licensure & AIA Project Phases"
+  metaTitle="Albuquerque Architect Selection Guide | NMBEA Licensure & AIA Phases"
+  description="How property owners in Albuquerque verify New Mexico Board of Examiners for Architects (NMBEA) licensure and evaluate AIA design phases (SD, DD, CD, CA)."
+  intro="Choosing a licensed architect in Albuquerque starts with verifying active New Mexico registration, reviewing relevant high-desert project experience, and understanding how standard architectural phases move a project from concept to completion."
+  image={site.detail}
+  imageAlt="Architectural material and light detail inspired by Albuquerque high-desert design"
+  imageCaption="Clear scope definition across SD, DD, CD, and CA phases keeps Albuquerque builds predictable."
+  sections={[
+    {
+      heading: "1. Verifying Licensure & Local Experience",
+      body: [
+        "In New Mexico, the title “Architect” and the stamping of regulated construction documents are governed by the New Mexico Board of Examiners for Architects (NMBEA)."
+      ],
+      bullets: [
+        { label: "Check NMBEA status", text: "Confirm active individual registration and firm authorization through the NMBEA public roster before signing an agreement." },
+        { label: "Review local permitting track record", text: "Ask about recent City of Albuquerque IDO submittals, Historic Overlay approvals, or Bernalillo County permits." },
+        { label: "Clarify consultant scope", text: "Confirm whether structural, civil, geotechnical, and MEP engineering are coordinated under the architect or contracted directly." }
+      ]
+    },
+    {
+      heading: "2. Standard AIA Architectural Phases",
+      body: [
+        "Most residential and commercial architecture engagements follow five structured phases:"
+      ],
+      cards: [
+        { title: "Pre-Design & Feasibility", text: "Site survey review, IDO zoning analysis, solar/view studies, program definition, and target budget alignment." },
+        { title: "Schematic Design (SD)", text: "Conceptual floor plans, site layout, massing studies, and preliminary exterior character." },
+        { title: "Design Development (DD)", text: "Refined dimensions, structural and mechanical integration, window schedules, and exterior material selections." },
+        { title: "Construction Documents (CD) & Administration (CA)", text: "Stamped permit/bid drawings, City Planning review responses, contractor bidding, and site observation visits during construction." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/permitting-and-zoning-abq/", title: "Permitting & IDO Zoning", desc: "City of Albuquerque IDO and Historic Preservation Overlays." },
+    { href: "/residential-architects-albuquerque/", title: "Residential Architecture", desc: "Custom homes across Sandia Heights, North Valley, and Nob Hill." },
+    { href: "/faq/", title: "FAQ", desc: "Common questions about abqarchitect.com and local context." }
+  ]}
+/>

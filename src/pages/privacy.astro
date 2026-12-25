@@ -1,0 +1,34 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+---
+<GuidePage
+  pathname="/privacy/"
+  crumb="Privacy"
+  eyebrow="Legal"
+  title="Privacy Policy"
+  metaTitle="Privacy Policy | abqarchitect.com"
+  description="Privacy policy for abqarchitect.com — a static informational and domain-for-sale website with no web forms or user accounts."
+  intro="abqarchitect.com is a static informational and domain-for-sale website. This site does not run user accounts, login systems, or on-site submission forms."
+  showAcquire={false}
+  isArticle={false}
+  sections={[
+    {
+      heading: "Information & Communications",
+      body: [
+        "When you choose to email sales@desertrich.com from your own mail client, the information you include in that message is used solely to evaluate and respond to your domain acquisition inquiry.",
+        "Standard web infrastructure logs (such as IP address, request path, and user agent) may be processed automatically by our hosting and CDN provider to deliver pages securely and mitigate automated abuse."
+      ]
+    },
+    {
+      heading: "Contact",
+      body: [
+        "Questions regarding this notice may be directed to sales@desertrich.com."
+      ]
+    }
+  ]}
+  related={[
+    { href: "/terms/", title: "Terms of Use", desc: "Domain-for-sale and informational disclaimers." },
+    { href: "/acquire/", title: "Acquire Domain", desc: "Submit an acquisition inquiry." },
+    { href: "/", title: "Overview", desc: "Return to abqarchitect.com." }
+  ]}
+/>

@@ -1,0 +1,46 @@
+---
+import GuidePage from "../components/GuidePage.astro";
+import { site } from "../data/site";
+---
+<GuidePage
+  pathname="/permitting-and-zoning-abq/"
+  crumb="Permitting & Zoning"
+  eyebrow="Local Regulatory Landscape"
+  title="Albuquerque Permitting & Zoning: IDO Districts, City Planning Review & Historic Overlay Zones"
+  metaTitle="Albuquerque Permitting & Zoning Guide | City of Albuquerque IDO & HPOZs"
+  description="Overview of the City of Albuquerque Integrated Development Ordinance (IDO), Planning Department building permits, View Protection Overlays, and Historic Preservation Overlay Zones."
+  intro="Navigating zoning and permitting early prevents costly redesigns in central New Mexico. Inside Albuquerque city limits, land use is governed by the Integrated Development Ordinance (IDO), while surrounding communities such as Bernalillo County, Los Ranchos, Corrales, and Rio Rancho administer separate codes."
+  image={site.hero}
+  imageAlt="Modern architecture in Albuquerque with the Sandia Mountains behind it"
+  imageCaption="Early IDO zoning and overlay checks anchor feasible massing and permitting schedules in Albuquerque."
+  sections={[
+    {
+      heading: "1. Integrated Development Ordinance (IDO) Fundamentals",
+      body: [
+        "Adopted by the City of Albuquerque, the IDO consolidates zoning districts, dimensional standards, and development review procedures into a single framework."
+      ],
+      cards: [
+        { title: "Zone Districts & Setbacks", text: "Residential (R-1, R-T, R-ML), Mixed-Use (MX-T, MX-L, MX-M), and Non-Residential zones define lot coverage, height caps, and setbacks." },
+        { title: "Accessory Dwelling Units (Casitas)", text: "Specific IDO rules govern permissive and conditional accessory dwellings, parking, and utility connections." },
+        { title: "View Protection Overlays (VPO)", text: "Northwest Mesa and Coors Corridor overlays regulate building height and reflective materials to protect viewsheds." },
+        { title: "City Planning & Permit Review", text: "Construction documents undergo zoning, building, structural, mechanical, electrical, and energy-code plan review before permit issuance." }
+      ]
+    },
+    {
+      heading: "2. Historic Preservation Overlay Zones (HPOZs)",
+      body: [
+        "Properties inside Albuquerque’s designated historic districts require Landmarks Commission Certificate of Appropriateness review for exterior alterations, additions, demolitions, or new infill construction."
+      ],
+      bullets: [
+        { label: "Designated districts", text: "Includes Old Town, Huning Highland, Fourth Ward, Eighth & Forrester, Silver Hill, and Spruce Park." },
+        { label: "Design guidelines", text: "Reviews focus on compatible roof forms, window proportions, setback alignment, and exterior materials." },
+        { label: "Early pre-application", text: "Scheduling an early review with City Planning staff clarifies submittal drawings and timeline expectations." }
+      ]
+    }
+  ]}
+  related={[
+    { href: "/architect-selection-guide-albuquerque/", title: "Architect Selection Guide", desc: "Verifying NMBEA licensure and AIA design phases." },
+    { href: "/residential-architects-albuquerque/", title: "Residential Architecture", desc: "Custom homes and infill across Albuquerque neighborhoods." },
+    { href: "/commercial-and-civic-architecture/", title: "Commercial & Civic", desc: "Adaptive reuse and infill along Central Ave and Downtown." }
+  ]}
+/>

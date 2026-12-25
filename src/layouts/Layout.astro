@@ -10,6 +10,7 @@ interface Props {
 const { title } = Astro.props;
 const path = Astro.url.pathname;
 const onFaq = path.startsWith("/faq");
+const onGuide = path.startsWith("/albuquerque-architecture");
 ---
 
 <!doctype html>
@@ -45,8 +46,8 @@ const onFaq = path.startsWith("/faq");
         </a>
 
         <div class="hidden items-center gap-6 text-sm font-medium text-zinc-300 md:flex">
-          <a class="hover:text-amber-400" href="/#buyers">Who it's for</a>
-          <a class="hover:text-amber-400" href="/#value">Why this name</a>
+          <a class="hover:text-amber-400" href="/#buyers">Who it’s for</a>
+          <a class:list={["hover:text-amber-400", onGuide && "text-amber-400"]} href="/albuquerque-architecture/">ABQ Guide</a>
           <a class="hover:text-amber-400" href="/#process">How to buy</a>
           <a class:list={["hover:text-amber-400", onFaq && "text-amber-400"]} href="/faq/">Questions</a>
         </div>
@@ -57,15 +58,15 @@ const onFaq = path.startsWith("/faq");
               <Icon name="menu" class="h-5 w-5" />
             </summary>
             <div class="fixed right-4 top-16 z-50 w-56 rounded-2xl border border-zinc-800 bg-zinc-950 p-2 shadow-2xl">
-              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#buyers">Who it's for</a>
-              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#value">Why this name</a>
+              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#buyers">Who it’s for</a>
+              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/albuquerque-architecture/">ABQ Guide</a>
               <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#process">How to buy</a>
               <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/faq/">Questions</a>
-              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#acquire">Price and inquiry</a>
+              <a class="block rounded-xl px-3 py-3 text-sm hover:bg-zinc-900" href="/#acquire">Submit an offer</a>
             </div>
           </details>
           <a href="/#acquire" class="inline-flex h-11 items-center justify-center rounded-xl bg-white px-4 text-sm font-semibold text-zinc-950 hover:bg-amber-50">
-            Acquire
+            Inquire
           </a>
         </div>
       </div>
@@ -78,17 +79,17 @@ const onFaq = path.startsWith("/faq");
     <footer class="border-t border-zinc-800">
       <div class="mx-auto max-w-screen-xl px-4 py-12 sm:px-6">
         <div class="rounded-3xl border border-amber-500/20 bg-zinc-900 px-5 py-8 text-center sm:px-10">
-          <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Available now</p>
+          <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Domain for sale</p>
           <h2 class="mt-3 text-3xl text-white heading-serif sm:text-4xl">Own abqarchitect.com</h2>
           <p class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-zinc-400 sm:text-base">
-            Asking price {site.priceDisplay}. Escrow included. Full transfer by push or auth code. Offers under {site.floorDisplay} are not reviewed.
+            Serious offers considered. Full ownership transfer by registrar push or authorization code through an escrow provider chosen by buyer and seller.
           </p>
           <div class="mt-6 flex flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
-            <a href={mailtoHref} class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-amber-500 px-5 text-sm font-semibold text-zinc-950 hover:bg-amber-400"><img src="/images/desertrich-mark.webp" alt="" width="28" height="28" loading="lazy" decoding="async" aria-hidden="true" style="width:28px;height:28px;border-radius:6px;display:inline-block;vertical-align:middle;margin-right:0.45rem;box-shadow:0 0 0 1px rgba(244,200,92,0.35);flex-shrink:0;" />
+            <a href={mailtoHref} class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-amber-500 px-5 text-sm font-semibold text-zinc-950 hover:bg-amber-400">
               <Icon name="mail" class="h-4 w-4" />
               <span>Email {site.email}</span>
             </a>
-            <button type="button" data-copy-email class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border border-zinc-700 px-5 text-sm font-medium text-zinc-200">
+            <button type="button" data-copy-email class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl border border-zinc-700 px-5 text-sm font-medium text-zinc-200 hover:border-amber-500/60">
               <Icon name="copy" class="h-4 w-4" />
               <span data-label>Copy email</span>
             </button>
@@ -97,14 +98,18 @@ const onFaq = path.startsWith("/faq");
 
         <div class="mt-8 border-t border-zinc-800 pt-6">
           <p class="max-w-3xl text-xs leading-relaxed text-zinc-500">
-            <strong class="font-medium text-zinc-400">What this page is.</strong>
-            abqarchitect.com is offered for sale as a domain name only. This is not an architecture firm, it does not provide design services, and it does not promise search rankings, traffic, or business results. The buyer receives the registration, transferred through escrow.
+            <strong class="font-medium text-zinc-400">Concept &amp; domain-for-sale notice.</strong>
+            abqarchitect.com is offered for sale as a domain name only; serious offers considered. This website is an informational concept page, not an operating architecture firm, and it does not provide architectural, engineering, permitting, or legal services, nor does it promise search rankings, traffic, or business outcomes. Ownership transfers through an escrow provider chosen by buyer and seller.
           </p>
           <div class="mt-6 flex flex-col gap-3 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between">
-            <p>© 2026 abqarchitect.com · Offered by <a class="text-zinc-300 underline-offset-2 hover:underline" href={site.sellerUrl}>{site.seller}</a></p>
+            <p class="inline-flex items-center gap-2">
+              <img src="/images/desertrich-mark.webp" alt="" width="24" height="24" loading="lazy" decoding="async" aria-hidden="true" class="h-6 w-6 rounded-md ring-1 ring-amber-400/35" />
+              <span>© 2026 abqarchitect.com. All rights reserved.</span>
+            </p>
             <div class="flex flex-wrap gap-x-4 gap-y-2">
-              <a class="hover:text-zinc-300" href="/">For sale</a>
-              <a class="hover:text-zinc-300" href="/faq/">Buying questions</a>
+              <a class="hover:text-zinc-300" href="/">Overview</a>
+              <a class="hover:text-zinc-300" href="/albuquerque-architecture/">Albuquerque Architecture Guide</a>
+              <a class="hover:text-zinc-300" href="/faq/">Questions</a>
               <a class="hover:text-zinc-300" href="/#acquire">Inquire</a>
             </div>
           </div>
@@ -115,11 +120,11 @@ const onFaq = path.startsWith("/faq");
     <div id="mobile-cta" class="fixed inset-x-0 bottom-0 z-40 border-t border-zinc-800 bg-zinc-950/95 backdrop-blur md:hidden">
       <div class="flex items-center justify-between gap-3 px-4 py-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
         <div>
-          <p class="text-xs uppercase tracking-widest text-zinc-500">Asking price</p>
-          <p class="text-lg font-semibold text-white">{site.priceDisplay}</p>
+          <p class="text-xs uppercase tracking-widest text-zinc-500">Domain for sale</p>
+          <p class="text-sm font-semibold text-white">Serious offers considered</p>
         </div>
-        <a href="/#acquire" class="inline-flex h-11 items-center justify-center rounded-xl bg-amber-500 px-5 text-sm font-semibold text-zinc-950">
-          Start acquisition
+        <a href={mailtoHref} class="inline-flex h-11 items-center justify-center rounded-xl bg-amber-500 px-5 text-sm font-semibold text-zinc-950">
+          Email offer
         </a>
       </div>
     </div>

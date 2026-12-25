@@ -30,7 +30,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
     <div class="relative z-10 mx-auto w-full max-w-screen-xl px-4 pb-16 pt-8 sm:px-6">
       <p class="inline-flex max-w-full items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3 py-1.5 text-xs font-semibold uppercase tracking-wide text-white">
         <span class="h-2 w-2 shrink-0 rounded-full bg-emerald-400"></span>
-        Exact-match .com · for sale
+        Exact-match .com · domain for sale
       </p>
       <h1 class="domain-wordmark heading-serif mt-5 max-w-full text-white">
         abqarchitect<span class="text-amber-400">.</span>com
@@ -39,21 +39,21 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
         The exact-match domain for an Albuquerque architect.
       </p>
       <p class="mt-4 max-w-2xl text-base leading-relaxed text-zinc-200">
-        Thirteen letters, a .com, and the name clients already use. {site.priceDisplay} once. Escrow included. You leave with the registration, not a lease.
+        Thirteen letters, a .com, and the local phrase clients already search. Serious offers considered for a one-time, domain-only ownership transfer through escrow.
       </p>
       <div class="mt-8 flex flex-col gap-3 sm:flex-row">
         <a href="#acquire" class="inline-flex min-h-12 items-center justify-center gap-2 rounded-2xl bg-white px-6 text-base font-semibold text-zinc-950 hover:bg-amber-50">
-          Acquire this domain
+          Inquire about this domain
           <Icon name="arrow" class="h-4 w-4" />
         </a>
-        <a href="#value" class="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/30 px-6 text-base font-medium text-white hover:bg-white/10">
-          Why buyers want it
+        <a href="/albuquerque-architecture/" class="inline-flex min-h-12 items-center justify-center rounded-2xl border border-white/30 px-6 text-base font-medium text-white hover:bg-white/10">
+          Albuquerque Architecture Guide
         </a>
       </div>
       <p class="mt-4 text-sm text-zinc-300">
-        Asking price <span class="font-semibold text-white">{site.priceDisplay}</span>
+        Serious offers considered
         <span class="mx-2 text-zinc-500">·</span>
-        Firm. Nothing under that is reviewed.
+        Direct inquiries to <a class="text-amber-400 underline-offset-2 hover:underline" href={mailtoHref}>{site.email}</a>
       </p>
     </div>
   </header>
@@ -95,13 +95,13 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <article class="lift rounded-3xl border border-zinc-800 bg-zinc-900 p-6">
         <h3 class="text-xl font-semibold text-white">Developer or design-build</h3>
         <p class="mt-3 text-sm leading-relaxed text-zinc-300">
-          Use it for a project office, a studio, or the company that wants to be the obvious local call.
+          Use it for a project office, a residential studio, or a central New Mexico design-build group.
         </p>
       </article>
       <article class="lift rounded-3xl border border-zinc-800 bg-zinc-900 p-6">
-        <h3 class="text-xl font-semibold text-white">Investor</h3>
+        <h3 class="text-xl font-semibold text-white">Long-term holder</h3>
         <p class="mt-3 text-sm leading-relaxed text-zinc-300">
-          Geo-profession .coms in real cities rarely come back to market. This one is available once.
+          Geo-profession .coms in major regional metros rarely come back to market once placed in active use.
         </p>
       </article>
     </div>
@@ -153,7 +153,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">A city people abbreviate.</h2>
       <div class="mt-5 space-y-4 text-base leading-relaxed text-zinc-300">
         <p>
-          Albuquerque is New Mexico’s largest city. The work here runs from high-desert houses and adaptive reuse to healthcare, campuses, and commercial buildings shaped by climate and light.
+          Albuquerque is New Mexico’s largest city. The work here runs from high-desert custom residences and adaptive reuse to healthcare, university campuses, and commercial buildings shaped by elevation, climate, and light.
         </p>
         <p>
           Locals say ABQ — the airport code, the shorthand, the way the city shows up in a search box. A firm that owns abqarchitect.com is speaking that dialect on day one.
@@ -176,9 +176,60 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
         decoding="async"
       />
       <figcaption class="border-t border-zinc-800 bg-zinc-900 px-5 py-4 text-sm text-zinc-300">
-        The right name signals quality, expertise, and local command.
+        High-desert residential architecture in Albuquerque framed against the Sandia Mountains.
       </figcaption>
     </figure>
+  </section>
+
+  <section id="albuquerque-architecture" class="border-t border-zinc-800 bg-zinc-900/60 py-16 sm:py-20">
+    <div class="mx-auto grid max-w-screen-xl items-center gap-8 px-4 sm:px-6 lg:grid-cols-2">
+      <figure class="overflow-hidden rounded-3xl border border-zinc-800 lg:order-1">
+        <img
+          src={site.detail}
+          alt="Architectural material and light detail inspired by Albuquerque high-desert design"
+          width="1200"
+          height="750"
+          class="aspect-[16/10] w-full object-cover"
+          loading="lazy"
+          decoding="async"
+        />
+        <figcaption class="border-t border-zinc-800 bg-zinc-900 px-5 py-4 text-sm text-zinc-300">
+          Thermal mass, deep shade, and clean geometry define contemporary New Mexico architecture.
+        </figcaption>
+      </figure>
+      <div class="lg:order-2">
+        <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Local architectural context</p>
+        <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">Designing for the Rio Grande Valley.</h2>
+        <div class="mt-5 space-y-4 text-base leading-relaxed text-zinc-300">
+          <p>
+            Architecture in Albuquerque responds to roughly 5,300 feet of elevation, intense high-desert sun, arid soils, and dramatic diurnal temperature swings between midday heat and cool desert nights.
+          </p>
+          <p>
+            From Pueblo Revival and Territorial Revival neighborhoods in Old Town and the North Valley to contemporary desert-modern residences in Sandia Heights and infill projects along Central Avenue, local architects navigate the City of Albuquerque Integrated Development Ordinance (IDO), Historic Preservation Overlays, and New Mexico Board of Examiners for Architects (NMBEA) licensure standards.
+          </p>
+        </div>
+        <div class="mt-6 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-950 p-4">
+            <h3 class="text-sm font-semibold text-white">Climate &amp; Passive Solar</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-zinc-400">
+              South-facing glazing, deep portals and overhangs, thermal-mass walls, and xeriscaped stormwater capture.
+            </p>
+          </div>
+          <div class="rounded-2xl border border-zinc-800 bg-zinc-950 p-4">
+            <h3 class="text-sm font-semibold text-white">Zoning &amp; Permitting</h3>
+            <p class="mt-1.5 text-xs leading-relaxed text-zinc-400">
+              City of Albuquerque IDO zone districts, Historic Overlay reviews, and NMBEA-stamped construction documents.
+            </p>
+          </div>
+        </div>
+        <div class="mt-6">
+          <a href="/albuquerque-architecture/" class="inline-flex items-center gap-2 text-sm font-semibold text-amber-400 underline-offset-2 hover:underline">
+            Read the full Albuquerque Architecture &amp; Permitting Guide
+            <Icon name="arrow" class="h-4 w-4" />
+          </a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section id="process" class="border-t border-zinc-800 bg-zinc-900 py-16 sm:py-20">
@@ -190,21 +241,21 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
           <p class="text-sm font-semibold text-amber-500">01</p>
           <h3 class="mt-3 flex items-center gap-2 text-xl font-semibold text-white"><Icon name="mail" class="h-5 w-5 text-amber-500" /> Inquire</h3>
           <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-            Send your name, email, and acceptance of the {site.priceDisplay} price. Replies go to {site.email}.
+            Email your offer and contact details to {site.email}. Serious offers considered.
           </p>
         </li>
         <li class="rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
           <p class="text-sm font-semibold text-amber-500">02</p>
           <h3 class="mt-3 flex items-center gap-2 text-xl font-semibold text-white"><Icon name="shield" class="h-5 w-5 text-amber-500" /> Escrow</h3>
           <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-            Price is confirmed and escrow is opened. You fund escrow. The seller does not take a direct wire for the name.
+            Once terms are agreed, transfer runs through an escrow provider chosen by buyer and seller.
           </p>
         </li>
         <li class="rounded-3xl border border-zinc-800 bg-zinc-950 p-6">
           <p class="text-sm font-semibold text-amber-500">03</p>
           <h3 class="mt-3 flex items-center gap-2 text-xl font-semibold text-white"><Icon name="key" class="h-5 w-5 text-amber-500" /> Transfer</h3>
           <p class="mt-3 text-sm leading-relaxed text-zinc-400">
-            Registrar push or auth code, your choice. When you control the domain, escrow releases payment. Usually one to five business days.
+            Registrar push or auth code, your choice. Once you control the domain, escrow releases funds — typically one to five business days.
           </p>
         </li>
       </ol>
@@ -214,20 +265,20 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
   <section id="acquire" class="mx-auto max-w-screen-xl scroll-mt-24 px-4 py-16 sm:px-6 sm:py-20">
     <div class="max-w-2xl">
       <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Acquire</p>
-      <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">One price. Full ownership.</h2>
+      <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">Domain-only sale. Full ownership.</h2>
       <p class="mt-4 text-base leading-relaxed text-zinc-300">
-        This is a category domain, priced for a buyer who will actually use it or hold it. The transaction is the name, the transfer, and escrow.
+        This is a category domain for an Albuquerque practice, developer, or long-term holder. The transaction is the domain registration and clean transfer through escrow.
       </p>
     </div>
     <div class="mt-8 grid items-start gap-6 lg:grid-cols-2">
       <div class="rounded-3xl border border-zinc-700 bg-zinc-900 p-6 sm:p-8">
         <p class="text-xs font-semibold uppercase tracking-widest text-zinc-500">One-time acquisition</p>
-        <p class="mt-3 text-5xl font-semibold tracking-tight text-white sm:text-6xl">{site.priceDisplay}</p>
-        <p class="mt-2 text-sm font-medium text-emerald-400">USD · full ownership transfer</p>
+        <p class="mt-3 text-3xl font-semibold tracking-tight text-white sm:text-4xl heading-serif">Serious offers considered</p>
+        <p class="mt-2 text-sm font-medium text-emerald-400">Full ownership transfer · domain name only</p>
         <dl class="mt-6 space-y-3 border-t border-zinc-800 pt-6 text-sm">
           <div class="flex items-center justify-between gap-4">
-            <dt class="text-zinc-400">Escrow and secure transfer</dt>
-            <dd class="font-medium text-white">Included</dd>
+            <dt class="text-zinc-400">Escrow transfer</dt>
+            <dd class="font-medium text-white">Chosen by buyer &amp; seller</dd>
           </div>
           <div class="flex items-center justify-between gap-4">
             <dt class="text-zinc-400">Push or auth code</dt>
@@ -238,12 +289,12 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
             <dd class="font-medium text-white">Yes</dd>
           </div>
           <div class="flex items-center justify-between gap-4">
-            <dt class="text-zinc-400">Offers under asking price</dt>
-            <dd class="font-medium text-white">Not reviewed</dd>
+            <dt class="text-zinc-400">Inquiries</dt>
+            <dd class="font-medium text-white">{site.email}</dd>
           </div>
         </dl>
         <a href={mailtoHref} class="mt-6 inline-flex min-h-12 w-full items-center justify-center rounded-2xl bg-amber-500 px-5 text-base font-semibold text-zinc-950 hover:bg-amber-400">
-          Begin secure acquisition
+          Email an offer
         </a>
       </div>
       <InquiryForm />
@@ -257,7 +308,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
           <p class="text-xs font-semibold uppercase tracking-widest text-amber-500">Questions</p>
           <h2 class="mt-3 text-4xl text-white heading-serif sm:text-5xl">Before you write.</h2>
         </div>
-        <a href="/faq/" class="text-sm font-medium text-amber-400 underline-offset-2 hover:underline">Read the buying guide</a>
+        <a href="/faq/" class="text-sm font-medium text-amber-400 underline-offset-2 hover:underline">Read the full FAQ</a>
       </div>
       <div class="mt-8">
         <FaqList items={faqs} />
@@ -270,7 +321,7 @@ import { faqs, graphSchema, homeDescription, homeTitle, mailtoHref, site } from 
       <p class="text-2xl leading-snug text-white heading-serif sm:text-3xl">
         “The best domains don’t just point at a website. They name the category.”
       </p>
-      <footer class="mt-4 text-sm text-zinc-500">For the architect, developer, or investor who wants the Albuquerque name.</footer>
+      <footer class="mt-4 text-sm text-zinc-500">For the architect, developer, or holder who wants the Albuquerque name.</footer>
     </blockquote>
   </section>
 </Layout>

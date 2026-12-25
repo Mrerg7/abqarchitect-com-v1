@@ -5,4 +5,3 @@
 /sitemap.xml /sitemap-index.xml 301
 
 # Browsers and crawlers often request favicon.ico
-/favicon.ico /favicon.svg 301
